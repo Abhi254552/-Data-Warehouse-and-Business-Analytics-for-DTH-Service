@@ -1,0 +1,31 @@
+# Editor directories
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlitedb
+*.db
+*.bak
+
+# Python cache (if any helper scripts are added)
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+
+# node modules (if any)
+node_modules/
+
+# JetBrains
+.idea/
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
